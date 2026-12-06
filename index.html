@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق نُسُكي | Privacy Policy — Nusski</title>
+  <meta name="description" content="سياسة الخصوصية الرسمية لتطبيق نُسُكي (Nusski) للقرآن الكريم ومواقيت الصلاة والأذكار واتجاه القبلة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1B365D;
+      --secondary: #4A90E2;
+      --bg: #F4F6F9;
+      --surface: #FFFFFF;
+      --border: #E5EBF2;
+      --chip-bg: #F0F3F7;
+      --text: #1A2433;
+      --text-muted: #5A6B80;
+      --accent-soft: rgba(27, 54, 93, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --primary: #89A5CC;
+        --secondary: #50E3C2;
+        --bg: #0A1118;
+        --surface: #121B24;
+        --border: #2A3A4E;
+        --chip-bg: #1E2A38;
+        --text: #EAF0F6;
+        --text-muted: #98A9BE;
+        --accent-soft: rgba(137, 165, 204, 0.12);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --primary: #89A5CC;
+      --secondary: #50E3C2;
+      --bg: #0A1118;
+      --surface: #121B24;
+      --border: #2A3A4E;
+      --chip-bg: #1E2A38;
+      --text: #EAF0F6;
+      --text-muted: #98A9BE;
+      --accent-soft: rgba(137, 165, 204, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 24px 16px 48px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--primary);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    :root[data-theme="dark"] .brand-badge {
+      color: #0A1118;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .brand-badge {
+        color: #0A1118;
+      }
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.3;
+    }
+
+    .brand-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--primary);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      background: var(--chip-bg);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-top: 8px;
+    }
+
+    li {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--primary);
+    }
+
+    a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 24px;
+    }
+
+    .lang-hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+        border-radius: 20px;
+      }
+      .hero h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">ن</div>
+        <div>
+          <div class="brand-title" data-ar="نُسُكي" data-en="Nusski (نُسُكي)">نُسُكي</div>
+          <div class="brand-sub">com.nusski.app</div>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn" id="langToggle" type="button">English</button>
+        <button class="btn" id="themeToggle" type="button">المظهر</button>
+      </div>
+    </header>
+
+    <!-- ARABIC CONTENT -->
+    <main id="content-ar">
+      <section class="card hero">
+        <h1>سياسة الخصوصية لتطبيق نُسُكي</h1>
+        <p>
+          نحن في تطبيق <strong>نُسُكي (Nusski)</strong> نلتزم بحماية خصوصيتك. توضّح هذه الصفحة كيفية تعامل التطبيق مع البيانات والأذونات على جهازك عند استخدامك لميزات القرآن الكريم ومواقيت الصلاة والأذكار واتجاه القبلة.
+        </p>
+        <div class="meta-chips">
+          <span class="chip">آخر تحديث: 6 ديسمبر 2026</span>
+          <span class="chip">بدون حسابات مستخدمين</span>
+          <span class="chip">بدون إعلانات أو تتبّع</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. جمع البيانات الشخصية</h2>
+        <p>
+          لا يقوم تطبيق <strong>نُسُكي</strong> بجمع أو تخزين أو بيع أو مشاركة أي بيانات شخصية تعريفية عن المستخدمين. يمكنك استخدام جميع ميزات التطبيق دون إنشاء حساب أو تسجيل دخول.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. الأذونات المستخدمة والغرض منها</h2>
+        <ul>
+          <li>
+            <strong>الموقع الجغرافي (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong>
+            يُستخدم موقعك الجغرافي محلياً على جهازك فقط لحساب مواقيت الصلاة بدقة وتحديد اتجاه القبلة. قد يتم إرسال الإحداثيات إلى خدمة الترميز الجغرافي (Geocoding) الخاصة بنظام التشغيل لعرض اسم المدينة والدولة فقط. لا يتم إرسال موقعك إلى خوادمنا ولا يُستخدم للتتبع أو الإعلانات.
+          </li>
+          <li>
+            <strong>الوصول إلى الإنترنت وحالة الشبكة (INTERNET / ACCESS_NETWORK_STATE):</strong>
+            يُستخدم للاتصال بخدمة التلاوات الصوتية (<strong>EveryAyah.com</strong>) عند تشغيل أو تحميل التلاوات القرآنية فقط.
+          </li>
+          <li>
+            <strong>الإشعارات والمنبّهات الدقيقة (POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / RECEIVE_BOOT_COMPLETED / VIBRATE / WAKE_LOCK):</strong>
+            تُستخدم لجدولة تنبيهات الأذان والأذكار محلياً على جهازك وضمان عملها في أوقاتها المحددة حتى بعد إعادة تشغيل الجهاز.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. التخزين المحلي وإدارة البيانات</h2>
+        <p>
+          تُحفظ جميع إعداداتك، وورد القراءة، والتلاوات الصوتية المحمّلة محلياً على جهازك فقط. يمكنك حذف التلاوات المحمّلة في أي وقت من خلال قسم «إدارة التخزين» داخل التطبيق، كما يؤدي حذف التطبيق أو مسح بياناته من إعدادات النظام إلى إزالة جميع البيانات المحفوظة محلياً.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. خدمات الأطراف الثالثة</h2>
+        <p>
+          لا يدمج التطبيق أي حزم إعلانات أو تحليلات تتبع (Analytics). تقتصر الاتصالات الخارجية على:
+        </p>
+        <ul>
+          <li><strong>EveryAyah.com:</strong> لجلب ملفات التلاوات الصوتية للقرآن الكريم.</li>
+          <li><strong>خدمة الترميز الجغرافي لنظام التشغيل:</strong> لتحويل الإحداثيات إلى اسم المدينة والدولة.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. خصوصية الأطفال</h2>
+        <p>
+          التطبيق مناسب لجميع الأعمار، ولا يجمع أي بيانات شخصية من أي مستخدم بما في ذلك الأطفال دون سن 13 عاماً.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. التعديلات على سياسة الخصوصية</h2>
+        <p>
+          قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة أو عند الحاجة. سيتم نشر أي تحديث على هذه الصفحة مع تعديل تاريخ «آخر تحديث» في الأعلى.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. تواصل معنا</h2>
+        <p>
+          إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية أو التطبيق، يمكنك التواصل معنا عبر البريد الإلكتروني:
+          <a href="mailto:khaedprog@gmail.com">khaedprog@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="content-en" class="lang-hidden" dir="ltr" lang="en">
+      <section class="card hero">
+        <h1>Privacy Policy — Nusski</h1>
+        <p>
+          At <strong>Nusski (نُسُكي)</strong>, we respect and protect your privacy. This Privacy Policy explains how the app handles information and device permissions when you use Quran reading, prayer times, Adhkar, and Qibla direction features.
+        </p>
+        <div class="meta-chips">
+          <span class="chip">Last Updated: December 6, 2026</span>
+          <span class="chip">No User Accounts</span>
+          <span class="chip">No Ads or Tracking</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Personal Data Collection</h2>
+        <p>
+          <strong>Nusski</strong> does not collect, store on external servers, sell, or share any personally identifiable information. You can use all features of the app without creating an account or signing in.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Permissions and How They Are Used</h2>
+        <ul>
+          <li>
+            <strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong>
+            Your location is used locally on your device to calculate accurate prayer times and Qibla direction. Coordinates may be passed to your operating system's Geocoding service solely to display your city and country name. Location data is never sent to our servers or used for tracking or advertising.
+          </li>
+          <li>
+            <strong>Internet &amp; Network State (INTERNET / ACCESS_NETWORK_STATE):</strong>
+            Used solely to stream or download Quran audio recitations from <strong>EveryAyah.com</strong>.
+          </li>
+          <li>
+            <strong>Notifications &amp; Exact Alarms (POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / RECEIVE_BOOT_COMPLETED / VIBRATE / WAKE_LOCK):</strong>
+            Used to schedule local Adhan and Adhkar reminders on your device and keep them active after device reboot.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Local Storage &amp; Data Deletion</h2>
+        <p>
+          All app preferences, reading progress, and downloaded audio recitations are stored locally on your device. You can delete downloaded audio files anytime from the in-app Storage Management screen, or remove all local data by clearing app data or uninstalling the app.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Third-Party Services</h2>
+        <p>
+          Nusski does not include advertising SDKs or behavioral analytics. External network requests are limited to:
+        </p>
+        <ul>
+          <li><strong>EveryAyah.com:</strong> Used to fetch Quran audio recitation files.</li>
+          <li><strong>Operating System Geocoding Service:</strong> Used to resolve coordinates into a city and country name.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Nusski is suitable for all ages and does not knowingly collect any personal information from anyone, including children under the age of 13.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated "Last Updated" date at the top.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy, please contact us at:
+          <a href="mailto:khaedprog@gmail.com">khaedprog@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span data-ar="© 2026 تطبيق نُسُكي — جميع الحقوق محفوظة" data-en="© 2026 Nusski App — All rights reserved">© 2026 تطبيق نُسُكي — جميع الحقوق محفوظة</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const html = document.documentElement;
+      const contentAr = document.getElementById('content-ar');
+      const contentEn = document.getElementById('content-en');
+      const langToggle = document.getElementById('langToggle');
+      const themeToggle = document.getElementById('themeToggle');
+
+      let currentLang = 'ar';
+      let currentTheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+
+      function applyLang(lang) {
+        currentLang = lang;
+        const isAr = lang === 'ar';
+        html.lang = isAr ? 'ar' : 'en';
+        html.dir = isAr ? 'rtl' : 'ltr';
+        contentAr.classList.toggle('lang-hidden', !isAr);
+        contentEn.classList.toggle('lang-hidden', isAr);
+        langToggle.textContent = isAr ? 'English' : 'العربية';
+        themeToggle.textContent = isAr
+          ? (currentTheme === 'dark' ? 'الوضع الفاتح' : 'الوضع الداكن')
+          : (currentTheme === 'dark' ? 'Light Mode' : 'Dark Mode');
+
+        document.querySelectorAll('[data-ar][data-en]').forEach((el) => {
+          el.textContent = isAr ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+        });
+      }
+
+      function applyTheme(theme) {
+        currentTheme = theme;
+        html.setAttribute('data-theme', theme);
+        applyLang(currentLang);
+      }
+
+      langToggle.addEventListener('click', () => {
+        applyLang(currentLang === 'ar' ? 'en' : 'ar');
+      });
+
+      themeToggle.addEventListener('click', () => {
+        applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+      });
+
+      // Support ?lang=en in URL for direct English link if needed
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('lang') === 'en') {
+        applyLang('en');
+      } else {
+        applyLang('ar');
+      }
+    })();
+  </script>
+</body>
+</html>
